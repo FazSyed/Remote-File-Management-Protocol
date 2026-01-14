@@ -332,7 +332,7 @@ class RFMPServer:
                 elif packet_type == 'DP':
                     # no file was opened for writing
                     if not file_arg:
-                        self.send_packet(client_socket, 'EE', '203', 'No file opened for writing')
+                        self.send_packet(client_socket, 'EE', '200', 'No file opened for writing')
                         continue
                     
                     encrypted_content = packet[1] # content to write (possibly encrypted) from client
