@@ -144,6 +144,12 @@ Examples:
 (End)
 ```
 
+### Server-Client Communication Diagram
+
+<img width="624" height="552" alt="Picture1" src="https://github.com/user-attachments/assets/881fb4a5-8844-401e-8af3-f880d34e1700" />
+<img width="624" height="649" alt="Picture2" src="https://github.com/user-attachments/assets/304baa46-7293-4b42-a1ed-82754ebae967" />
+<img width="624" height="672" alt="Picture3" src="https://github.com/user-attachments/assets/586a8010-6fd9-44b6-a047-43aeacfc21db" />
+
 ---
 
 ## 🛠 Supported Commands
