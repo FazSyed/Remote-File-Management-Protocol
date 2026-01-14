@@ -166,7 +166,7 @@ Examples:
 * `pwd`
 * `whoami`
 * `date`
-* `uptime`
+* `hostname`
 
 ---
 
@@ -176,12 +176,12 @@ The server may respond with **Exception Event (EE)** packets.
 
 ### Example Error Codes
 
-| Code | Meaning           |
-| ---- | ----------------- |
-| 100  | Invalid Command   |
-| 101  | File Not Found    |
-| 102  | Permission Denied |
-| 103  | Encryption Error  |
+| Code | Meaning                             |
+| ---- | ------------------------------------|
+| 200  | File or directory Related Errors    |
+| 201  | File Reading/Writing Related Errors |
+| 202  | Unknown Command                     |
+| 203  | Command Execution Related Errors    |
 
 Packet format:
 
